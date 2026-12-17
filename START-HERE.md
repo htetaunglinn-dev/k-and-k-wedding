@@ -1,7 +1,7 @@
-# K & K wedding invitation — version 6
+# K & K wedding invitation — version 20
 
 Editable source for Aung Khine Soe & Htet Thiri Khine's invitation.
-Includes the seven selected photos, Canon in D audio and attribution,
+Includes the six selected photos, Canon in D audio and attribution,
 light blue pocket envelope, scratch-date reveal, animated record player,
 English / 日本語 switch, RSVP API, and guest-list CSV export.
 
@@ -63,3 +63,9 @@ https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100301
 Licensed under Creative Commons Attribution 3.0:
 https://creativecommons.org/licenses/by/3.0/
 Recording used without modification. Keep the attribution when sharing.
+
+Version 18: latest supplied final portrait; Japanese dates use 2027年3月21日 and 2027年1月31日. Retired photos are excluded from public hosting and this package.
+
+Version 19: single-line Japanese date greeting and hearts on both sides of the revealed date.
+
+Version 20 restores the exact requested Japanese sentence, with a wider responsive date card and both date hearts.
